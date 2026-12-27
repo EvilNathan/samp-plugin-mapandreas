@@ -1,3 +1,11 @@
+# samp-plugin-mapandreas — Rust port (Fase 8)
+
+> **Rust rewrite** untuk [samp-server-rust](https://github.com/NathanKanaeru/samp-rust) (Fase 8 plugin ABI), clean-room dari `.inc`/README publik asli saja (source asli tidak dibaca/disalin). Kode Rust di [`rust/`](rust/): 6 native heightmap .hmap (data heightmap tidak dibundel), 7 test. Ledger native/forward + bagian BELUM TERBUKTI: `rust/crates/plugin-mapandreas/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh penulis [philip1337/samp-plugin-mapandreas](https://github.com/philip1337/samp-plugin-mapandreas). Licence: licence repo asli (lihat LICENSE di repo ini) berlaku juga untuk rewrite Rust ini. Bagian dari [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins), topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 # Map Andreas Plugin  #
 
 [![sampctl](https://img.shields.io/badge/sampctl-samp--plugin--mapandreas-2f2f2f.svg?style=for-the-badge)](https://github.com/philip1337/samp-plugin-mapandreas)
